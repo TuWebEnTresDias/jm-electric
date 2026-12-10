@@ -19,7 +19,7 @@ Estados: `proposed`, `approved`, `drafted`, `review`, `ready`, `published`. Solo
 | 5 | published | Mantenimiento de aire acondicionado: qué consultar si cambió su funcionamiento | `mantenimiento-aire-acondicionado` | Reconocer cambios y preparar una consulta | Alcance real del mantenimiento y recomendaciones del fabricante |
 | 6 | published | Qué datos reunir para consultar por un grupo electrógeno | `consulta-mantenimiento-grupo-electrogeno` | Preparar una consulta de mantenimiento | Equipos atendidos y alcance del servicio |
 | 7 | proposed | Iluminación para el hogar: cómo describir el resultado que buscás | `planificar-iluminacion-hogar` | Comunicar necesidades de iluminación | Opciones y alcance del proyecto |
-| 8 | proposed | Cableado estructurado: cuándo consultar por una red de datos | `cuando-consultar-cableado-estructurado` | Identificar necesidades de conectividad | Tipos de instalaciones atendidas |
+| 8 | published | Cuándo consultar por cableado estructurado para tu red de datos | `cuando-consultar-cableado-estructurado` | Identificar necesidades de conectividad | Tipos de instalaciones atendidas |
 | 9 | proposed | Energía solar y cortes de luz: qué preguntar sobre el respaldo | `energia-solar-respaldo-cortes` | Distinguir generación de respaldo | Soluciones ofrecidas y límites de autonomía |
 | 10 | proposed | Qué información ayuda a pedir un presupuesto eléctrico | `pedir-presupuesto-electrico` | Describir un trabajo sin intervenir la instalación | Datos necesarios para evaluar y presupuestar |
 | 11 | proposed | Cámaras de seguridad: preguntas sobre grabación y acceso | `camaras-grabacion-acceso` | Comparar almacenamiento y permisos | Opciones disponibles, conservación y condiciones |
@@ -168,3 +168,9 @@ La home y el índice usan tarjetas con imagen superior, categoría y resumen. Fo
 ## Guía publicada — consulta-mantenimiento-grupo-electrogeno
 
 **Estado:** `published` · Publicada el 2026-11-25. URL: https://jm-electric.com.ar/blogs/consulta-mantenimiento-grupo-electrogeno/
+
+## Guía publicada — cuando-consultar-cableado-estructurado
+
+- Fecha editorial: 2026-12-10 (Argentina).
+- URL canónica: https://jm-electric.com.ar/blogs/cuando-consultar-cableado-estructurado/
+- Portada: ilustración editorial original, no representa un trabajo del cliente.
