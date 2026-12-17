@@ -174,3 +174,9 @@ La home y el índice usan tarjetas con imagen superior, categoría y resumen. Fo
 - Fecha editorial: 2026-12-10 (Argentina).
 - URL canónica: https://jm-electric.com.ar/blogs/cuando-consultar-cableado-estructurado/
 - Portada: ilustración editorial original, no representa un trabajo del cliente.
+
+## Guía publicada — energia-solar-respaldo-cortes
+
+- Fecha editorial: 2026-12-17 (Argentina).
+- URL canónica: https://jm-electric.com.ar/blogs/energia-solar-respaldo-cortes/
+- Portada: ilustración editorial original, no representa un trabajo del cliente.
