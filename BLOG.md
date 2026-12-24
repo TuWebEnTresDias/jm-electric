@@ -21,7 +21,7 @@ Estados: `proposed`, `approved`, `drafted`, `review`, `ready`, `published`. Solo
 | 7 | proposed | Iluminación para el hogar: cómo describir el resultado que buscás | `planificar-iluminacion-hogar` | Comunicar necesidades de iluminación | Opciones y alcance del proyecto |
 | 8 | published | Cuándo consultar por cableado estructurado para tu red de datos | `cuando-consultar-cableado-estructurado` | Identificar necesidades de conectividad | Tipos de instalaciones atendidas |
 | 9 | proposed | Energía solar y cortes de luz: qué preguntar sobre el respaldo | `energia-solar-respaldo-cortes` | Distinguir generación de respaldo | Soluciones ofrecidas y límites de autonomía |
-| 10 | proposed | Qué información ayuda a pedir un presupuesto eléctrico | `pedir-presupuesto-electrico` | Describir un trabajo sin intervenir la instalación | Datos necesarios para evaluar y presupuestar |
+| 10 | ready | Llave térmica y disyuntor: qué función cumple cada uno | `llave-termica-y-disyuntor` | Comprender funciones distintas de protecciones eléctricas | No permitir intervención doméstica; consulta profesional |
 | 11 | proposed | Cámaras de seguridad: preguntas sobre grabación y acceso | `camaras-grabacion-acceso` | Comparar almacenamiento y permisos | Opciones disponibles, conservación y condiciones |
 | 12 | proposed | Reformas en casa: cuándo consultar por la instalación eléctrica | `instalacion-electrica-antes-reforma` | Anticipar cambios de consumo y distribución | Alcance de evaluación y coordinación |
 
@@ -180,3 +180,12 @@ La home y el índice usan tarjetas con imagen superior, categoría y resumen. Fo
 - Fecha editorial: 2026-12-17 (Argentina).
 - URL canónica: https://jm-electric.com.ar/blogs/energia-solar-respaldo-cortes/
 - Portada: ilustración editorial original, no representa un trabajo del cliente.
+
+## Guía preparada — llave-termica-y-disyuntor
+
+- Reemplaza el tema propuesto de presupuesto eléctrico, no publicado.
+- Fecha editorial prevista: 2026-12-24 (Argentina).
+- URL canónica prevista: https://jm-electric.com.ar/blogs/llave-termica-y-disyuntor/
+- Portada original ilustrativa, no representa trabajo real.
+- Fuentes: SRT y ENRE (en la guía).
+- Pendiente QA visual y despliegue.
