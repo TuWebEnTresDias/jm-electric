@@ -194,8 +194,8 @@ La home y el índice usan tarjetas con imagen superior, categoría y resumen. Fo
 
 - **Estado:** `ready` (pendiente de verificación del sitio servido).
 - **Fecha editorial prevista:** 2026-12-30 (Argentina).
-- **Título:** Nueva obra en Belgrano: un vistazo al avance de JM Eléctric.
+- **Título:** Proyecto eléctrico en Belgrano: una obra al 60 % de avance.
 - **URL canónica prevista:** https://jm-electric.com.ar/blogs/obra-belgrano-avance/
 - **Intención:** mostrar la obra nueva en Belgrano mediante fotografías reales y aportar una orientación práctica para una primera consulta de obra o reforma.
-- **Evidencia:** fotografías aportadas por el cliente con finalidad de publicación y autorización de uso; se conservaron vistas del espacio y detalles, con recortes selectivos para no exponer rostros, carteles o documentación ajena.
-- **Límites:** obra en curso; sin datos técnicos o resultados confirmados más allá de lo visible. La publicación especial ocupa la tanda del 30/12; se mantienen los temas propuestos 11 y 12 para futuras tandas.
+- **Evidencia:** fotografías aportadas por el cliente con finalidad de publicación y autorización de uso; recortes selectivos de privacidad. El 30/12, el cliente confirmó que JM Eléctric es responsable del proyecto eléctrico de un futuro complejo de entretenimiento en Belgrano, avance aproximado del 60 %, tablero general, canalizaciones por piso, bandejas portacables y cañería metálica ya realizados.
+- **Límites:** obra en curso; los trabajos consignados corresponden al avance informado por el cliente, no una puesta en servicio ni certificación final. La publicación especial ocupa la tanda del 30/12; se mantienen los temas propuestos 11 y 12 para futuras tandas.
