@@ -189,3 +189,13 @@ La home y el índice usan tarjetas con imagen superior, categoría y resumen. Fo
 - Portada original ilustrativa, no representa trabajo real.
 - Fuentes: SRT y ENRE (en la guía).
 - Pendiente QA visual y despliegue.
+
+## Reportaje especial preparado — obra-belgrano-avance
+
+- **Estado:** `ready` (pendiente de verificación del sitio servido).
+- **Fecha editorial prevista:** 2026-12-30 (Argentina).
+- **Título:** Nueva obra en Belgrano: un vistazo al avance de JM Eléctric.
+- **URL canónica prevista:** https://jm-electric.com.ar/blogs/obra-belgrano-avance/
+- **Intención:** mostrar la obra nueva en Belgrano mediante fotografías reales y aportar una orientación práctica para una primera consulta de obra o reforma.
+- **Evidencia:** fotografías aportadas por el cliente con finalidad de publicación y autorización de uso; se conservaron vistas del espacio y detalles, con recortes selectivos para no exponer rostros, carteles o documentación ajena.
+- **Límites:** obra en curso; sin datos técnicos o resultados confirmados más allá de lo visible. La publicación especial ocupa la tanda del 30/12; se mantienen los temas propuestos 11 y 12 para futuras tandas.
